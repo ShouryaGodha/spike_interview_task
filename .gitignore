@@ -1,0 +1,17 @@
+# secrets — never commit
+.env
+*virtual key*.txt
+# local state
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+/data/
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+
+# The assignment brief stays local
+interview-task-1.pdf
